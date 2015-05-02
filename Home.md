@@ -9,3 +9,5 @@ Short-term roadmap for minify and parse:
 * Handle XHTML documents?
 * Implement a JS lightweight parser
 * Implement a JS minifier with local variable renaming
+* Implement SQL parser and minifier??
+* Implement 'beautify' to reverse 'minify'??
