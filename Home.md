@@ -7,6 +7,7 @@ Short-term roadmap for minify and parse:
 * Optimize and test CSS minification
 * Test with go-fuzz from dvyukov
 * Handle XHTML documents?
+* Implement SVG minifier using http://www.petercollingridge.co.uk/blog/svg-optimiser and https://github.com/svg/svgo
 * Implement a JS lightweight parser
 * Implement a JS minifier with local variable renaming
 * Implement SQL parser and minifier??
