@@ -1,3 +1,4 @@
+## Roadmap
 Short-term roadmap for minify and parse:
 
 * ~~Improve CSS parser to implement the same technique as HTML/JSON does (ie. a lightweight parser)~~
@@ -15,3 +16,5 @@ Maybe but probably not:
 * Handle XHTML documents
 * Implement SQL parser and minifier
 * Implement 'beautify' to reverse 'minify'
+
+## Bugs found by go-fuzz
