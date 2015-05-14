@@ -18,5 +18,5 @@ Maybe but probably not:
 * Implement 'beautify' to reverse 'minify'
 
 ### Bugs found by go-fuzz
-4e4d04b4a742426af928d34a32058a3a8446b8c9
-b4161f8bb223ffca0a433837ae699ec01144848b
+https://github.com/tdewolff/minify/commit/4e4d04b4a742426af928d34a32058a3a8446b8c9
+https://github.com/tdewolff/parse/commit/b4161f8bb223ffca0a433837ae699ec01144848b
