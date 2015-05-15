@@ -19,4 +19,5 @@ Maybe but probably not:
 
 ### Bugs found by go-fuzz
 * HTML [4e4d04b](https://github.com/tdewolff/minify/commit/4e4d04b4a742426af928d34a32058a3a8446b8c9)
-* HTML & XML [b4161f8](https://github.com/tdewolff/parse/commit/b4161f8bb223ffca0a433837ae699ec01144848b) + [b4161f8](https://github.com/tdewolff/parse/commit/b4161f8bb223ffca0a433837ae699ec01144848b)
+* HTML & XML [b4161f8](https://github.com/tdewolff/parse/commit/b4161f8bb223ffca0a433837ae699ec01144848b) [b4161f8](https://github.com/tdewolff/parse/commit/b4161f8bb223ffca0a433837ae699ec01144848b)
+* CSS [ebea09e](https://github.com/tdewolff/minify/commit/ebea09ee3fa4f6219b7f6228f27cf7e9c5c5f719) [240df9d](https://github.com/tdewolff/minify/commit/240df9df7f9fb10b108e0d22160ed9a69cb1f802) [1490291](https://github.com/tdewolff/parse/commit/149029188a16bcc6b7dfda9ac07f7f4b99bd96c2)
