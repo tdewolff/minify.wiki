@@ -5,9 +5,9 @@ Short-term roadmap for minify and parse:
 * ~~Implement XML parser and minifier according to the specs~~
 * ~~Optimize and test JSON minification~~
 * ~~Optimize and test XML minification~~
-* Optimize and ~~test~~ CSS minification
+* ~~Optimize and test CSS minification~~
 * Expand SVG minifier using https://github.com/svg/svgo
-* Test with https://github.com/dvyukov/go-fuzz
+* ~~Test with https://github.com/dvyukov/go-fuzz~~
 * Implement JS lightweight parser
 * Implement JS minifier with local variable renaming
 
