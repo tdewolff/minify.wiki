@@ -16,6 +16,7 @@ Maybe but probably not:
 * Handle XHTML documents
 * Implement SQL parser and minifier
 * Implement 'beautify' to reverse 'minify'
+* Implement source maps for JS for example
 
 ### Bugs found by go-fuzz
 * HTML [4e4d04b](https://github.com/tdewolff/minify/commit/4e4d04b4a742426af928d34a32058a3a8446b8c9)
