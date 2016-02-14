@@ -16,3 +16,6 @@
 
 #### SVG
 - [d9bc3b7](https://github.com/tdewolff/minify/commit/d9bc3b776654fb1a8869a661422d858448d5f4f3): large negative exponents not always give minification
+
+#### JS
+- [ee06aca](https://github.com/tdewolff/minify/commit/ee06acaea11424344846f0d80c26bc0c0eeb0d6a): unexpected EOF in template string
