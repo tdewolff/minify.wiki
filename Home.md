@@ -4,7 +4,7 @@
 
 #### HTML & XML
 - [b4161f8](https://github.com/tdewolff/parse/commit/b4161f8bb223ffca0a433837ae699ec01144848b) + [5bc9130](https://github.com/tdewolff/parse/commit/5bc9130ece7cbeac376105bc018915ecaa4754cc): invalid attribute values gave out-of-bounds
-- [6c59df6](https://github.com/tdewolff/minify/commit/338bac4b6c17d2c1366f634f609108c4d9b5bd67) + [338bac4](https://github.com/tdewolff/minify/commit/6c59df6bd8ba628fd4c5ac1b5b64ca4f394cc3b7) + [0656cb4](https://github.com/tdewolff/minify/commit/0656cb4b386d411592bb952b9214de58ff53dde3) + [f558b7f](https://github.com/tdewolff/minify/commit/f558b7f925eb7605d1e2fe1790b9d7ada3b6fd4c) + [bdad3ed](https://github.com/tdewolff/minify/commit/bdad3edcf963863ea368145e6adafc60f7465e2f): early ending end tag
+- [6c59df6](https://github.com/tdewolff/minify/commit/338bac4b6c17d2c1366f634f609108c4d9b5bd67) + [338bac4](https://github.com/tdewolff/minify/commit/6c59df6bd8ba628fd4c5ac1b5b64ca4f394cc3b7) + [0656cb4](https://github.com/tdewolff/minify/commit/0656cb4b386d411592bb952b9214de58ff53dde3) + [f558b7f](https://github.com/tdewolff/minify/commit/f558b7f925eb7605d1e2fe1790b9d7ada3b6fd4c) + [bdad3ed](https://github.com/tdewolff/minify/commit/bdad3edcf963863ea368145e6adafc60f7465e2f) + [1795b03](https://github.com/tdewolff/minify/commit/1795b030ee3021bba227d2ee6e9fcacdfa2eddf5): early ending end tag
 
 #### CSS
 - [ebea09e](https://github.com/tdewolff/minify/commit/ebea09ee3fa4f6219b7f6228f27cf7e9c5c5f719): early string ending for font-family
