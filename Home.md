@@ -1,11 +1,10 @@
 ### Bugs found by go-fuzz
 #### HTML
 - [4e4d04b](https://github.com/tdewolff/minify/commit/4e4d04b4a742426af928d34a32058a3a8446b8c9): attr index buffer still used old indices
-- [338bac4](https://github.com/tdewolff/minify/commit/338bac4b6c17d2c1366f634f609108c4d9b5bd67): empty end tag
-- [6c59df6](https://github.com/tdewolff/minify/commit/6c59df6bd8ba628fd4c5ac1b5b64ca4f394cc3b7): early ending end tag
 
 #### HTML & XML
 - [b4161f8](https://github.com/tdewolff/parse/commit/b4161f8bb223ffca0a433837ae699ec01144848b) + [5bc9130](https://github.com/tdewolff/parse/commit/5bc9130ece7cbeac376105bc018915ecaa4754cc): invalid attribute values gave out-of-bounds
+- [6c59df6](https://github.com/tdewolff/minify/commit/338bac4b6c17d2c1366f634f609108c4d9b5bd67) + [338bac4](https://github.com/tdewolff/minify/commit/6c59df6bd8ba628fd4c5ac1b5b64ca4f394cc3b7) + [0656cb4](https://github.com/tdewolff/minify/commit/0656cb4b386d411592bb952b9214de58ff53dde3) + [f558b7f](https://github.com/tdewolff/minify/commit/f558b7f925eb7605d1e2fe1790b9d7ada3b6fd4c) + : early ending end tag
 
 #### CSS
 - [ebea09e](https://github.com/tdewolff/minify/commit/ebea09ee3fa4f6219b7f6228f27cf7e9c5c5f719): early string ending for font-family
