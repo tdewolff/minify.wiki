@@ -21,3 +21,10 @@
 
 #### JS
 - [ee06aca](https://github.com/tdewolff/minify/commit/ee06acaea11424344846f0d80c26bc0c0eeb0d6a): unexpected EOF in template string
+
+### Forgetmenots
+Try reducing bounds checking where possible due to compiler improvements
+
+Remove the assert dependency in the test packages of parse
+
+Determine HTML attribute quotes in the parser to reduce redundant work
