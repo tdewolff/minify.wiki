@@ -30,8 +30,8 @@ Remove the assert dependency in the test packages of parse
 Determine HTML attribute quotes in the parser to reduce redundant work
 
 ## Possible minification techniques
-Minify HTML inside IE if-comments #47, if-comments are already non-spec, so I'm hesitant
+Minify HTML inside IE if-comments [#47](https://github.com/tdewolff/minify/issues/47), if-comments are already non-spec, so I'm hesitant
 
-Convert units of numbers in CSS and SVG #33, from pt/in/cm/mm to px for example, this might be imprecise and costly
+Convert units of numbers in CSS and SVG [#33](https://github.com/tdewolff/minify/issues/33), from pt/in/cm/mm to px for example, this might be imprecise and costly
 
-Rewrite HTML entities in text #11, this might be very costly with little result
+Rewrite HTML entities in text [#11](https://github.com/tdewolff/minify/issues/11), this might be very costly with little result
