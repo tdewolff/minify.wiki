@@ -1,4 +1,4 @@
-### Bugs found by go-fuzz
+## Bugs found by go-fuzz
 #### HTML
 - [4e4d04b](https://github.com/tdewolff/minify/commit/4e4d04b4a742426af928d34a32058a3a8446b8c9): attr index buffer still used old indices
 
@@ -22,9 +22,16 @@
 #### JS
 - [ee06aca](https://github.com/tdewolff/minify/commit/ee06acaea11424344846f0d80c26bc0c0eeb0d6a): unexpected EOF in template string
 
-### Forgetmenots
+## Possible performance improvements
 Try reducing bounds checking where possible due to compiler improvements
 
 Remove the assert dependency in the test packages of parse
 
 Determine HTML attribute quotes in the parser to reduce redundant work
+
+## Possible minification techniques
+Minify HTML inside IE if-comments #47, if-comments are already non-spec, so I'm hesitant
+
+Convert units of numbers in CSS and SVG #33, from pt/in/cm/mm to px for example, this might be imprecise and costly
+
+Rewrite HTML entities in text #11, this might be very costly with little result
