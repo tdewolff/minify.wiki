@@ -25,8 +25,6 @@
 ## Possible performance improvements
 Try reducing bounds checking where possible due to compiler improvements
 
-Remove the assert dependency in the test packages of parse
-
 Determine HTML attribute quotes in the parser to reduce redundant work
 
 ## Possible minification techniques
